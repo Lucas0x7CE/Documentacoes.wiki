@@ -1,3 +1,5 @@
+Aqui tentarei explicar um problema sutil que ocorre devido ao comportamento do getchar, que passou despercebido por mim quando eu estava estudando.
+
 Estudo de caso do seguinte código: 
 
 `#include <stdio.h>`
